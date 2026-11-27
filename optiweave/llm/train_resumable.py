@@ -192,6 +192,19 @@ def train_worker(config):
     max_steps = training["max_steps"]
     warmup_steps = training["warmup_steps"]
 
+    continuation_start = config.get(
+        "continuation", {}
+    ).get("start_step", 0)
+
+    schedule_steps = max_steps - continuation_start
+
+    if not 0 <= continuation_start < max_steps:
+        raise ValueError("Invalid continuation start")
+
+    if not 0 <= warmup_steps < schedule_steps - 1:
+        raise ValueError("Invalid continuation warmup")
+
+
     execution = config["_execution"]
 
     stop_at_step = execution["stop_at_step"]
@@ -304,8 +317,8 @@ def train_worker(config):
         model.train()
 
         learning_rate = cosine_learning_rate(
-            step=step,
-            total_steps=max_steps,
+            step=step - continuation_start,
+            total_steps=schedule_steps,
             warmup_steps=warmup_steps,
             peak_lr=training["learning_rate"],
             min_lr=training["min_learning_rate"],
