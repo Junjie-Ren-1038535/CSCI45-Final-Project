@@ -2,9 +2,6 @@
 {
     "experiment": "instruction_sft",
     "seed": 42,
-    "length_aware_batching": true,
-    "bucket_multiplier": 16,
-    "checkpoint_interval": 100,
     "base_checkpoint": "/mnt/optiweave-data/checkpoints/llm/production_1b/inference/best.pt",
     "dataset_root": "/mnt/optiweave-data/instruction/processed",
     "output_root": "/mnt/optiweave-data/checkpoints/llm/instruction_sft",
@@ -20,7 +17,10 @@
         "grad_clip": 1.0,
         "eval_interval": 250,
         "log_interval": 25,
-        "dynamic_padding": true
+        "dynamic_padding": true,
+        "length_aware_batching": true,
+        "bucket_multiplier": 16,
+        "checkpoint_interval": 100
     },
     "distributed": {
         "num_workers": 2,
