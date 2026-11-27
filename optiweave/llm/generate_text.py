@@ -105,6 +105,8 @@ class TextGenerator:
         top_p=0.95,
         seed=42,
         add_bos=False,
+        repetition_penalty=1.0,
+        no_repeat_ngram_size=0,
     ):
 
         if not prompt.strip():
@@ -146,7 +148,9 @@ class TextGenerator:
             top_k=top_k,
             top_p=top_p,
             eos_id=self.eos_id,
-            seed=seed
+            seed=seed,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
         )
 
         if self.device.type == "cuda":
