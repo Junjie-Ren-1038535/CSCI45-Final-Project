@@ -98,7 +98,7 @@ class InstructionDataset(Dataset):
 
         return x, y
 
-    
+
     def get_trimmed_batch(
         self,
         indices,
@@ -149,4 +149,3 @@ class InstructionDataset(Dataset):
         ).to(device)
 
         return x, y
-
