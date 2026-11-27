@@ -1,0 +1,146 @@
+{
+  "pretrained": [
+    {
+      "question": "What is science?",
+      "answer": "What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What",
+      "generated_tokens": 100,
+      "tokens_per_second": 129.74881726142107,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is ReLU?",
+      "answer": "What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What",
+      "generated_tokens": 100,
+      "tokens_per_second": 127.34003825514814,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is the universe?",
+      "answer": "What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer:",
+      "generated_tokens": 100,
+      "tokens_per_second": 130.99722232564235,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer:",
+      "generated_tokens": 100,
+      "tokens_per_second": 130.30073334566538,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is the difference between RAM and storage?",
+      "answer": "What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: How does the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?",
+      "generated_tokens": 100,
+      "tokens_per_second": 124.36254681866049,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is gravity?",
+      "answer": "What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What",
+      "generated_tokens": 100,
+      "tokens_per_second": 134.39202084384235,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is a neural network?",
+      "answer": "What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is the neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What",
+      "generated_tokens": 100,
+      "tokens_per_second": 129.9844270661155,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is Python?",
+      "answer": "Python is a Python language, and it is a Python language. Python is a Python language, and it is a Python language. Python is a Python language. Python is a Python language. Python is a Python language, and it is a Python language. Python is a Python language, but it is a Python language language. Python is a Python language language. Python is a Python language language language. Python is a Python language language language language language language language language language language language language language language language language",
+      "generated_tokens": 100,
+      "tokens_per_second": 131.61688821359155,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is the purpose of an operating system?",
+      "answer": "What is the purpose of an operating system?\nAnswer: How is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of a operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is",
+      "generated_tokens": 100,
+      "tokens_per_second": 127.28166025835473,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "Why is the sky blue?",
+      "answer": "What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What",
+      "generated_tokens": 100,
+      "tokens_per_second": 125.98516890887905,
+      "stopped_on_eos": false
+    }
+  ],
+  "instruction_sft": [
+    {
+      "question": "What is science?",
+      "answer": "science is a science that is used to solve problems. It is used to solve problems in a variety of ways, such as the use of scientific data, science, and science. It is used to solve problems in a variety of ways, such as helping to solve problems, solve problems, and solve problems.",
+      "generated_tokens": 63,
+      "tokens_per_second": 159.66637822409115,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is ReLU?",
+      "answer": "ReLU is a company that has a large business, with a company that has a large business and has a large business, a company that has a large business, and a large business.",
+      "generated_tokens": 40,
+      "tokens_per_second": 181.3350772594904,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is the universe?",
+      "answer": "The universe is a galaxy that is composed of two stars, one of which is the largest galaxies. The universe is composed of two stars, the largest galaxies, and the largest galaxies.",
+      "generated_tokens": 38,
+      "tokens_per_second": 187.38160445592507,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "machine learning is a type of machine learning that is used to learn the world of computers and systems. It is a type of machine learning that is used to learn from data. Machine learning is used to learn the world of computers and computers, while machine learning is used to learn the world of computers. Machine learning is used to learn the world of computers, from computers to computers, and to learn the world of computers. Machine learning is used to learn the world of computers, and to",
+      "generated_tokens": 100,
+      "tokens_per_second": 129.6890167946164,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is the difference between RAM and storage?",
+      "answer": "RAM is a type of storage system that is used to store data and store data in a variety of ways. It is used to store data in a variety of ways, such as storage, storage, storage, and storage. It is used to store data in a variety of ways, such as storage, storage, storage, storage, and storage. It is used to store data in a variety of ways, such as storage, storage, storage, storage, storage, and storage.",
+      "generated_tokens": 99,
+      "tokens_per_second": 124.83777364172062,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is gravity?",
+      "answer": "gravity is the amount of energy that is used to convert the energy into energy.",
+      "generated_tokens": 17,
+      "tokens_per_second": 211.75990132409402,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is a neural network?",
+      "answer": "A neural network is a network that uses a network of neural networks to generate data from a network. It is a network that uses a network of data to generate data from a network to generate a network. A neural network is used to generate data from a network to generate data from a network. A neural network can also generate a network of data from a network to a network. A neural network can generate a network of data from a network to a network that is then stored in a network.",
+      "generated_tokens": 100,
+      "tokens_per_second": 130.32660405172626,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "What is Python?",
+      "answer": "Python is a programming language used to be used to create a code. Python is used to create a code that is used to create a code. Python is used to create a code that is used to create a code. Python is used to create a code that is used to create a code that is used to create a code. Python is used to create a code that is used to create a code that is used to create a code that is used to create a code. Python is used to create",
+      "generated_tokens": 100,
+      "tokens_per_second": 129.11232103193447,
+      "stopped_on_eos": false
+    },
+    {
+      "question": "What is the purpose of an operating system?",
+      "answer": "The purpose of an operating system is to provide a system that can be used to generate a system that is not able to perform the operating system. This system can also be used to perform the operating system, such as a computer program, a program, and a program. It can also be used to automate the operating system, such as a system, or a program.",
+      "generated_tokens": 76,
+      "tokens_per_second": 142.63177343036028,
+      "stopped_on_eos": true
+    },
+    {
+      "question": "Why is the sky blue?",
+      "answer": "The sky blue is a blue.",
+      "generated_tokens": 8,
+      "tokens_per_second": 217.96203933814675,
+      "stopped_on_eos": true
+    }
+  ]
+}
