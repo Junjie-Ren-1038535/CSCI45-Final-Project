@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What is science?",
+    "prompt": "Question: What is science?\nAnswer:",
+    "completion": " What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What",
+    "full_text": "Question: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What is science?\nAnswer: What",
+    "input_tokens": 12,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7708186751697212,
+    "tokens_per_second": 129.7321967166684,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is ReLU?",
+    "prompt": "Question: What is ReLU?\nAnswer:",
+    "completion": " What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What",
+    "full_text": "Question: What is ReLU?\nAnswer: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What is ReLU?\nAttention: What",
+    "input_tokens": 14,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7489192739594728,
+    "tokens_per_second": 133.52573965857292,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is the universe?",
+    "prompt": "Question: What is the universe?\nAnswer:",
+    "completion": " What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer:",
+    "full_text": "Question: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer: What is the universe?\nAnswer:",
+    "input_tokens": 13,
+    "generated_tokens": 100,
+    "generation_seconds": 0.752737196860835,
+    "tokens_per_second": 132.84849004012733,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is machine learning?",
+    "prompt": "Question: What is machine learning?\nAnswer:",
+    "completion": " What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer:",
+    "full_text": "Question: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: What is machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer: How is machine learning?\nAnswer: How does machine learning?\nAnswer:",
+    "input_tokens": 13,
+    "generated_tokens": 100,
+    "generation_seconds": 0.741200972115621,
+    "tokens_per_second": 134.91617491349007,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is the difference between RAM and storage?",
+    "prompt": "Question: What is the difference between RAM and storage?\nAnswer:",
+    "completion": " What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: How does the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?",
+    "full_text": "Question: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?\nAnswer: How does the difference between RAM and storage?\nAnswer: What is the difference between RAM and storage?",
+    "input_tokens": 18,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7731316972058266,
+    "tokens_per_second": 129.34406953098645,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is gravity?",
+    "prompt": "Question: What is gravity?\nAnswer:",
+    "completion": " What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What",
+    "full_text": "Question: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What is gravity?\nAnswer: What",
+    "input_tokens": 12,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7583686800207943,
+    "tokens_per_second": 131.86198564695212,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is a neural network?",
+    "prompt": "Question: What is a neural network?\nAnswer:",
+    "completion": " What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is the neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What",
+    "full_text": "Question: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is the neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What is a neural network?\nAnswer: What",
+    "input_tokens": 14,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7491311258636415,
+    "tokens_per_second": 133.4879790032943,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is Python?",
+    "prompt": "Question: What is Python?\nAnswer:",
+    "completion": " What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: How is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: How",
+    "full_text": "Question: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: How is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: What is Python?\nAnswer: How is Python?\nAnswer: How",
+    "input_tokens": 12,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7604508670046926,
+    "tokens_per_second": 131.5009349570285,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "What is the purpose of an operating system?",
+    "prompt": "Question: What is the purpose of an operating system?\nAnswer:",
+    "completion": " What is the purpose of an operating system?\nAnswer: How is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of a operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is",
+    "full_text": "Question: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: How is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of a operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is the purpose of an operating system?\nAnswer: What is",
+    "input_tokens": 17,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7795790599193424,
+    "tokens_per_second": 128.27435361122488,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  },
+  {
+    "question": "Why is the sky blue?",
+    "prompt": "Question: Why is the sky blue?\nAnswer:",
+    "completion": " What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What",
+    "full_text": "Question: Why is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What is the sky blue?\nAnswer: What",
+    "input_tokens": 14,
+    "generated_tokens": 100,
+    "generation_seconds": 0.7439981219358742,
+    "tokens_per_second": 134.40894143630524,
+    "stopped_on_eos": false,
+    "device": "cpu"
+  }
+]
