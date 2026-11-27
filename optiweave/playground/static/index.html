@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="OptiWeave Language Model Playground">
+
+    <title>OptiWeave Playground</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/app.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <div class="brand">
+            <div class="logo">OW</div>
+            <div>
+                <h1>OptiWeave</h1>
+                <span class="subtitle">
+                    Language Model Playground
+                </span>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <span id="status" class="status">
+                Connecting
+            </span>
+            <button id="theme-button"
+                    class="secondary"
+                    aria-label="Toggle color theme">
+                Theme
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <span class="eyebrow">DISTRIBUTED INTELLIGENCE</span>
+        <h2>Explore language generation.</h2>
+        <p>
+            A language model trained from scratch using
+            heterogeneous distributed GPU computing.
+        </p>
+    </section>
+
+    <section class="model-stats">
+        <div class="stat">
+            <span>Parameters</span>
+            <strong id="parameters">—</strong>
+        </div>
+
+        <div class="stat">
+            <span>Training tokens</span>
+            <strong id="training-tokens">—</strong>
+        </div>
+
+        <div class="stat">
+            <span>Perplexity</span>
+            <strong id="perplexity">—</strong>
+        </div>
+
+        <div class="stat">
+            <span>Inference device</span>
+            <strong id="device">—</strong>
+        </div>
+    </section>
+
+    <section class="workspace">
+
+        <div class="panel">
+
+            <div class="panel-heading">
+                <h3>Text completion</h3>
+                <button id="clear-button" class="secondary">
+                    Clear
+                </button>
+            </div>
+
+            <label for="prompt">Input prompt</label>
+
+            <textarea id="prompt"
+                      maxlength="16000"
+                      placeholder="Enter a prompt to continue..."
+                      rows="5"></textarea>
+
+            <div class="examples">
+                <span>Try an example:</span>
+
+                <button class="example"
+                    data-prompt="The future of artificial intelligence is">
+                    Artificial intelligence
+                </button>
+
+                <button class="example"
+                    data-prompt="The universe is filled with">
+                    Science
+                </button>
+
+                <button class="example"
+                    data-prompt="Once upon a time, in a small village">
+                    Creative writing
+                </button>
+            </div>
+
+            <details class="settings">
+                <summary>Generation settings</summary>
+
+                <div class="settings-grid">
+
+                    <div class="setting">
+                        <label for="temperature">
+                            Temperature
+                            <output id="temperature-value">0.8</output>
+                        </label>
+                        <input id="temperature" type="range"
+                               min="0" max="2" step="0.05" value="0.8">
+                    </div>
+
+                    <div class="setting">
+                        <label for="top-k">
+                            Top-k
+                            <output id="top-k-value">50</output>
+                        </label>
+                        <input id="top-k" type="range"
+                               min="1" max="200" value="50">
+                    </div>
+
+                    <div class="setting">
+                        <label for="top-p">
+                            Top-p
+                            <output id="top-p-value">0.95</output>
+                        </label>
+                        <input id="top-p" type="range"
+                               min="0.05" max="1" step="0.05" value="0.95">
+                    </div>
+
+                    <div class="setting">
+                        <label for="max-tokens">
+                            Maximum new tokens
+                            <output id="max-tokens-value">128</output>
+                        </label>
+                        <input id="max-tokens" type="range"
+                               min="1" max="512" value="128">
+                    </div>
+
+                    <div class="setting">
+                        <label for="seed">Random seed</label>
+                        <input id="seed" type="number"
+                               min="0" max="4294967295" value="42">
+                    </div>
+
+                    <div class="setting">
+                        <button id="random-seed" class="secondary">
+                            Randomize seed
+                        </button>
+                    </div>
+
+                </div>
+            </details>
+
+            <button id="generate-button" class="primary" disabled>
+                Generate text
+            </button>
+
+            <p id="error" class="error" role="alert" hidden></p>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-heading">
+                <h3>Generated output</h3>
+                <button id="copy-button" class="secondary" disabled>
+                    Copy
+                </button>
+            </div>
+
+            <div id="result" class="result" aria-live="polite">
+                <span class="placeholder">
+                    Generated text will appear here.
+                </span>
+            </div>
+
+            <div class="performance">
+                <div class="stat">
+                    <span>Generation speed</span>
+                    <strong id="speed">—</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Generation time</span>
+                    <strong id="latency">—</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Generated tokens</span>
+                    <strong id="generated-tokens">—</strong>
+                </div>
+            </div>
+
+            <p id="stop-reason" class="muted"></p>
+
+        </div>
+
+    </section>
+
+    <section class="about panel">
+        <h3>About OptiWeave</h3>
+
+        <p>
+            OptiWeave explores resource-efficient machine learning
+            through adaptive workload distribution across
+            heterogeneous computing hardware.
+        </p>
+
+        <div class="architecture">
+            <span>Decoder-only GPT</span>
+            <span id="layers">6 layers</span>
+            <span id="heads">8 attention heads</span>
+            <span id="context">256-token context</span>
+            <span id="vocabulary">16,384 vocabulary</span>
+        </div>
+
+        <p class="muted">
+            This is an experimental base language model, not an
+            instruction-tuned assistant. Generated content may
+            be inaccurate or incomplete.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    OptiWeave &middot; Resource-efficient distributed machine learning
+</footer>
+
+</body>
+</html>
