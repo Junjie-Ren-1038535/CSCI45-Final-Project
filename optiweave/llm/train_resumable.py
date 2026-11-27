@@ -15,6 +15,11 @@ from optiweave.llm.checkpoint_coordinator import (
     deserialize_checkpoint,
 )
 
+from optiweave.llm.inference_export import (
+    build_inference_state,
+    serialize_inference,
+)
+
 from optiweave.llm.training_state import (
     config_fingerprint,
 )
@@ -532,6 +537,56 @@ def train_worker(config):
                             payload,
                         )
                     )
+                if config["checkpoint"]["export_inference"]:
+                    export_names = []
+
+                    if is_best:
+                        export_names.append("best")
+
+                    if milestone is not None:
+                        export_names.append(
+                            f"milestone_{milestone:03d}"
+                        )
+
+                    if (
+                        completed_step == max_steps
+                        and config["checkpoint"]["save_final"]
+                    ):
+                        export_names.append("final")
+
+                    if export_names:
+                        inference_state = (
+                            build_inference_state(
+                                checkpoint_state=state,
+                                config=config,
+                            )
+                        )
+
+                        inference_payload = (
+                            serialize_inference(
+                                inference_state
+                            )
+                        )
+
+                        for export_name in export_names:
+                            exported = ray.get(
+                                coordinator.save_inference.remote(
+                                    export_name,
+                                    inference_payload,
+                                )
+                            )
+
+                            print(
+                                f"Inference exported | "
+                                f"name={export_name} | "
+                                f"size="
+                                f"{exported['bytes'] / 1024**2:.2f} MiB",
+                                flush=True,
+                            )
+
+                        del inference_state
+                        del inference_payload
+
 
                 print(
                     f"Checkpoint saved | "

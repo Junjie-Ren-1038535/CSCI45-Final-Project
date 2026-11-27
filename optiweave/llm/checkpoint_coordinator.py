@@ -69,7 +69,7 @@ class CheckpointCoordinator:
         fd, temporary = tempfile.mkstemp(
             prefix=f".{path.name}.",
             suffix=".tmp",
-            dir=self.root,
+            dir=path.parent,
         )
 
         try:
@@ -81,7 +81,7 @@ class CheckpointCoordinator:
             os.replace(temporary, path)
 
             directory_fd = os.open(
-                self.root,
+                path.parent,
                 os.O_RDONLY | os.O_DIRECTORY,
             )
 
@@ -166,6 +166,36 @@ class CheckpointCoordinator:
                 payload
             ).hexdigest(),
         }
+
+
+    def save_inference(self, name, payload):
+        if not re.fullmatch(
+            r"[A-Za-z0-9_-]+",
+            name,
+        ):
+            raise ValueError(
+                f"Invalid inference name: {name}"
+            )
+
+        inference_dir = self.root / "inference"
+
+        inference_dir.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+
+        path = inference_dir / f"{name}.pt"
+
+        self._atomic_write(path, payload)
+
+        return {
+            "path": str(path),
+            "bytes": len(payload),
+            "sha256": hashlib.sha256(
+                payload
+            ).hexdigest(),
+        }
+
 
     def load_named(self, name):
         path = self._path(name)
