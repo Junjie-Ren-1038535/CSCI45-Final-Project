@@ -409,3 +409,17 @@ not a directly measured runtime improvement.
 
 Additional figures are available in
 [docs/figures](docs/figures/).
+
+## License
+
+The original OptiWeave software is released under
+the [MIT License](LICENSE).
+
+Third-party software and datasets remain subject
+to their respective licenses and terms.
+
+The MIT License does not grant additional rights
+to third-party datasets or trained model weights.
+
+See [Dataset provenance](docs/datasets.md) for
+additional information.
