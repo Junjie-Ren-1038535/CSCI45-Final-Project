@@ -367,4 +367,46 @@ machine learning through a unified experimental framework.
 | [Architecture](docs/architecture.md) | System design and distributed execution |
 | [Experimental evaluation](docs/experiments.md) | Methodology, performance results and limitations |
 | [Model card](docs/model_card.md) | Model architecture, training and intended use |
+| [Reproducibility guide](docs/reproduction.md) | Installation, testing and experiment reproduction |
+| [Dataset provenance](docs/datasets.md) | Data sources, preparation and distribution policy |
 | [FP16 optimization](docs/fp16_optimization.md) | Reduced-precision communication experiments |
+
+## Research highlights
+
+### Distributed GPU optimization
+
+![Distributed training throughput](docs/figures/01_distributed_training.svg)
+
+### Repeated heterogeneous GPU experiments
+
+![Repeated GPU benchmarks](docs/figures/02_repeated_gpu_benchmarks.svg)
+
+Error bars represent the standard deviation across
+three trials per configuration.
+
+### Communication optimization
+
+![Communication latency](docs/figures/03_communication_latency.svg)
+
+### Throughput and convergence trade-off
+
+![Batch throughput](docs/figures/05_batch_throughput.svg)
+
+![Batch convergence](docs/figures/06_batch_convergence.svg)
+
+### Language model training
+
+![Pretraining progress](docs/figures/07_pretraining_history.svg)
+
+![Instruction fine-tuning](docs/figures/09_instruction_convergence.svg)
+
+### Dynamic sequence trimming
+
+![Dynamic padding](docs/figures/10_dynamic_padding.svg)
+
+The reduction represents processed token positions,
+not a directly measured runtime improvement.
+
+Additional figures are available in
+[docs/figures](docs/figures/).
+

@@ -1,5 +1,6 @@
 
 import json
+import os
 
 from pathlib import Path
 
@@ -7,8 +8,11 @@ from datasets import load_dataset
 
 
 ROOT = Path(
-    "/mnt/optiweave-data/instruction"
-)
+    os.getenv(
+        "OPTIWEAVE_INSTRUCTION_ROOT",
+        "/mnt/optiweave-data/instruction",
+    )
+).expanduser()
 
 RAW_DIR = ROOT / "raw"
 CACHE_DIR = ROOT / "cache"
