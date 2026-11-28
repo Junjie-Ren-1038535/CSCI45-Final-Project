@@ -158,3 +158,31 @@ in the source repository.
 
 Exact end-to-end reproduction requires access to the
 corresponding datasets and preparation procedures.
+
+## Optional environment configuration
+
+The following environment variables support custom
+installation locations and distributed environments.
+
+| Variable | Purpose |
+|---|---|
+| OPTIWEAVE_CUDA_LIBRARY_PATH | Override CUDA library search paths |
+| OPTIWEAVE_INSTRUCTION_ROOT | Instruction dataset download location |
+| OPTIWEAVE_RTX3060_NODE | Ray node address for legacy RTX 3060 benchmarks |
+| OPTIWEAVE_GTX1050_NODE | Ray node address for legacy GTX 1050 benchmarks |
+| OPTIWEAVE_NCCL_INTERFACE | Optional NCCL network interface selection |
+| OPTIWEAVE_MODEL_PATH | Inference checkpoint location |
+| OPTIWEAVE_TOKENIZER_PATH | Tokenizer location |
+| OPTIWEAVE_DEVICE | Inference execution device |
+| OPTIWEAVE_THREADS | CPU inference thread count |
+
+GPU library discovery assumes compatible Python environment
+locations across distributed workers unless explicitly
+overridden.
+
+The instruction downloader supports a configurable root.
+Other dataset preparation and training components may
+require corresponding path configuration.
+
+Historical experiment configurations retain their original
+settings to preserve recorded experiment fingerprints.

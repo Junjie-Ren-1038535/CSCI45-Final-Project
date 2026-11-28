@@ -9,24 +9,7 @@ from ray.util.scheduling_strategies import (
 from optiweave.cluster import ClusterManager
 
 
-CUDA_LIB_PATH = "/home/a/ml-venv/lib/python3.11/site-packages/nvidia"
-
-CUDA_LIBRARIES = [
-    "cuda_runtime",
-    "cuda_nvrtc",
-    "cublas",
-    "cufft",
-    "curand",
-    "cusolver",
-    "cusparse",
-    "cudnn",
-    "nccl"
-]
-
-LIBRARY_PATH = ":".join(
-    f"{CUDA_LIB_PATH}/{library}/lib"
-    for library in CUDA_LIBRARIES
-)
+from optiweave.cuda.environment import LIBRARY_PATH
 
 
 @ray.remote(num_cpus=1, num_gpus=1)

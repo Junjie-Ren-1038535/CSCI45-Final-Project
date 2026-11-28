@@ -409,4 +409,3 @@ not a directly measured runtime improvement.
 
 Additional figures are available in
 [docs/figures](docs/figures/).
-
