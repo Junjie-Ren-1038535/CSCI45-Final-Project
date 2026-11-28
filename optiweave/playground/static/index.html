@@ -1,13 +1,15 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="OptiWeave Language Model Playground">
+          content="OptiWeave — Resource-efficient distributed AI research playground">
 
     <title>OptiWeave Playground</title>
 
@@ -19,53 +21,72 @@
 
 <header class="header">
     <div class="header-inner">
+
         <div class="brand">
             <div class="logo">OW</div>
+
             <div>
                 <h1>OptiWeave</h1>
+
                 <span class="subtitle">
-                    Language Model Playground
+                    Distributed AI Research Playground
                 </span>
             </div>
         </div>
 
         <div class="header-actions">
+
             <span id="status" class="status">
                 Connecting
             </span>
+
             <button id="theme-button"
                     class="secondary"
                     aria-label="Toggle color theme">
                 Theme
             </button>
+
         </div>
+
     </div>
 </header>
 
 <main class="container">
 
+    <!-- Introduction -->
+
     <section class="intro">
-        <span class="eyebrow">DISTRIBUTED INTELLIGENCE</span>
-        <h2>Explore language generation.</h2>
+
+        <span class="eyebrow">
+            DISTRIBUTED INTELLIGENCE
+        </span>
+
+        <h2>Explore distributed intelligence.</h2>
+
         <p>
-            A language model trained from scratch using
-            heterogeneous distributed GPU computing.
+            An experimental instruction-tuned language model
+            pretrained on two billion tokens using heterogeneous
+            distributed GPU computing.
         </p>
+
     </section>
 
+    <!-- Model statistics -->
+
     <section class="model-stats">
+
         <div class="stat">
             <span>Parameters</span>
             <strong id="parameters">—</strong>
         </div>
 
         <div class="stat">
-            <span>Training tokens</span>
+            <span>Pretraining tokens</span>
             <strong id="training-tokens">—</strong>
         </div>
 
         <div class="stat">
-            <span>Perplexity</span>
+            <span>Instruction perplexity</span>
             <strong id="perplexity">—</strong>
         </div>
 
@@ -73,125 +94,270 @@
             <span>Inference device</span>
             <strong id="device">—</strong>
         </div>
+
     </section>
 
+    <!-- Interactive workspace -->
+
     <section class="workspace">
+
+        <!-- Input panel -->
 
         <div class="panel">
 
             <div class="panel-heading">
-                <h3>Text completion</h3>
-                <button id="clear-button" class="secondary">
+
+                <h3>Question answering</h3>
+
+                <button id="clear-button"
+                        class="secondary">
                     Clear
                 </button>
+
             </div>
 
-            <label for="prompt">Input prompt</label>
+            <label for="context-input">
+                Context (optional)
+            </label>
+
+            <textarea id="context-input"
+                      maxlength="16000"
+                      placeholder="Provide background information for your question..."
+                      rows="3"></textarea>
+
+            <label for="prompt">
+                Your question
+            </label>
 
             <textarea id="prompt"
                       maxlength="16000"
-                      placeholder="Enter a prompt to continue..."
-                      rows="5"></textarea>
+                      placeholder="Ask OptiWeave a question..."
+                      rows="4"></textarea>
+
+            <p class="muted">
+                The model supports a 256-token context window.
+                Keep your question and optional context concise.
+            </p>
+
+            <!-- Example questions -->
 
             <div class="examples">
+
                 <span>Try an example:</span>
 
                 <button class="example"
-                    data-prompt="The future of artificial intelligence is">
-                    Artificial intelligence
-                </button>
-
-                <button class="example"
-                    data-prompt="The universe is filled with">
+                        data-prompt="What is science?">
                     Science
                 </button>
 
                 <button class="example"
-                    data-prompt="Once upon a time, in a small village">
-                    Creative writing
+                        data-prompt="What is Python?">
+                    Programming
                 </button>
+
+                <button class="example"
+                        data-prompt="What is machine learning?">
+                    Machine learning
+                </button>
+
+                <button class="example"
+                        data-prompt="Which two GPUs does OptiWeave use?"
+                        data-context="OptiWeave uses an RTX 3060 and a GTX 1050 for distributed training.">
+                    Context-based QA
+                </button>
+
             </div>
 
+            <!-- Generation settings -->
+
             <details class="settings">
+
                 <summary>Generation settings</summary>
 
                 <div class="settings-grid">
 
                     <div class="setting">
+
                         <label for="temperature">
                             Temperature
-                            <output id="temperature-value">0.8</output>
+
+                            <output id="temperature-value">
+                                0.5
+                            </output>
                         </label>
-                        <input id="temperature" type="range"
-                               min="0" max="2" step="0.05" value="0.8">
+
+                        <input id="temperature"
+                               type="range"
+                               min="0"
+                               max="2"
+                               step="0.05"
+                               value="0.5">
+
                     </div>
 
                     <div class="setting">
+
                         <label for="top-k">
                             Top-k
-                            <output id="top-k-value">50</output>
+
+                            <output id="top-k-value">
+                                30
+                            </output>
                         </label>
-                        <input id="top-k" type="range"
-                               min="1" max="200" value="50">
+
+                        <input id="top-k"
+                               type="range"
+                               min="1"
+                               max="200"
+                               value="30">
+
                     </div>
 
                     <div class="setting">
+
                         <label for="top-p">
                             Top-p
-                            <output id="top-p-value">0.95</output>
+
+                            <output id="top-p-value">
+                                0.9
+                            </output>
                         </label>
-                        <input id="top-p" type="range"
-                               min="0.05" max="1" step="0.05" value="0.95">
+
+                        <input id="top-p"
+                               type="range"
+                               min="0.05"
+                               max="1"
+                               step="0.05"
+                               value="0.9">
+
                     </div>
 
                     <div class="setting">
+
                         <label for="max-tokens">
                             Maximum new tokens
-                            <output id="max-tokens-value">128</output>
+
+                            <output id="max-tokens-value">
+                                100
+                            </output>
                         </label>
-                        <input id="max-tokens" type="range"
-                               min="1" max="512" value="128">
+
+                        <input id="max-tokens"
+                               type="range"
+                               min="1"
+                               max="256"
+                               value="100">
+
                     </div>
 
                     <div class="setting">
-                        <label for="seed">Random seed</label>
-                        <input id="seed" type="number"
-                               min="0" max="4294967295" value="42">
+
+                        <label for="repetition-penalty">
+                            Repetition penalty
+
+                            <output id="repetition-penalty-value">
+                                1.2
+                            </output>
+                        </label>
+
+                        <input id="repetition-penalty"
+                               type="range"
+                               min="1"
+                               max="2"
+                               step="0.05"
+                               value="1.2">
+
                     </div>
 
                     <div class="setting">
-                        <button id="random-seed" class="secondary">
+
+                        <label for="no-repeat-ngram">
+                            No-repeat n-gram size
+
+                            <output id="no-repeat-ngram-value">
+                                3
+                            </output>
+                        </label>
+
+                        <input id="no-repeat-ngram"
+                               type="range"
+                               min="0"
+                               max="8"
+                               step="1"
+                               value="3">
+
+                    </div>
+
+                    <div class="setting">
+
+                        <label for="seed">
+                            Random seed
+                        </label>
+
+                        <input id="seed"
+                               type="number"
+                               min="0"
+                               max="4294967295"
+                               value="42">
+
+                    </div>
+
+                    <div class="setting">
+
+                        <button id="random-seed"
+                                class="secondary">
                             Randomize seed
                         </button>
+
                     </div>
 
                 </div>
+
             </details>
 
-            <button id="generate-button" class="primary" disabled>
-                Generate text
+            <button id="generate-button"
+                    class="primary"
+                    disabled>
+                Generate answer
             </button>
 
-            <p id="error" class="error" role="alert" hidden></p>
+            <p id="error"
+               class="error"
+               role="alert"
+               hidden></p>
 
         </div>
+
+        <!-- Response panel -->
 
         <div class="panel">
 
             <div class="panel-heading">
-                <h3>Generated output</h3>
-                <button id="copy-button" class="secondary" disabled>
+
+                <h3>Model response</h3>
+
+                <button id="copy-button"
+                        class="secondary"
+                        disabled>
                     Copy
                 </button>
+
             </div>
 
-            <div id="result" class="result" aria-live="polite">
+            <div id="result"
+                 class="result"
+                 aria-live="polite">
+
                 <span class="placeholder">
-                    Generated text will appear here.
+                    The model's answer will appear here.
                 </span>
+
             </div>
+
+            <!-- Inference performance -->
 
             <div class="performance">
+
                 <div class="stat">
                     <span>Generation speed</span>
                     <strong id="speed">—</strong>
@@ -206,6 +372,7 @@
                     <span>Generated tokens</span>
                     <strong id="generated-tokens">—</strong>
                 </div>
+
             </div>
 
             <p id="stop-reason" class="muted"></p>
@@ -214,28 +381,60 @@
 
     </section>
 
+    <!-- Project information -->
+
     <section class="about panel">
+
         <h3>About OptiWeave</h3>
 
         <p>
-            OptiWeave explores resource-efficient machine learning
-            through adaptive workload distribution across
-            heterogeneous computing hardware.
+            OptiWeave is a distributed machine learning research
+            framework designed to explore resource-efficient
+            computation through adaptive workload allocation,
+            heterogeneous GPU training, communication optimization,
+            and distributed data processing.
+        </p>
+
+        <p>
+            The language model was trained from scratch using
+            an NVIDIA GeForce RTX 3060 and an NVIDIA GeForce
+            GTX 1050, followed by supervised instruction
+            fine-tuning.
         </p>
 
         <div class="architecture">
+
             <span>Decoder-only GPT</span>
-            <span id="layers">6 layers</span>
-            <span id="heads">8 attention heads</span>
-            <span id="context">256-token context</span>
-            <span id="vocabulary">16,384 vocabulary</span>
+
+            <span>Instruction-tuned</span>
+
+            <span id="layers">
+                6 layers
+            </span>
+
+            <span id="heads">
+                8 attention heads
+            </span>
+
+            <span id="context">
+                256-token context
+            </span>
+
+            <span id="vocabulary">
+                16,384 vocabulary
+            </span>
+
         </div>
 
         <p class="muted">
-            This is an experimental base language model, not an
-            instruction-tuned assistant. Generated content may
-            be inaccurate or incomplete.
+            OptiWeave is an experimental 8.98-million-parameter
+            research model. Its primary purpose is to demonstrate
+            distributed machine learning optimization rather than
+            provide reliable general-purpose assistance.
+            Responses may contain inaccurate, repetitive, or
+            incomplete information.
         </p>
+
     </section>
 
 </main>
@@ -245,4 +444,5 @@
 </footer>
 
 </body>
+
 </html>
