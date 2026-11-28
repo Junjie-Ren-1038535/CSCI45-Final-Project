@@ -1,0 +1,72 @@
+{
+  "experiment": "production_2b",
+  "dataset_root": "/mnt/optiweave-data/tokenized",
+  "model": {
+    "vocab_size": 16384,
+    "block_size": 256,
+    "n_layer": 6,
+    "n_head": 8,
+    "n_embd": 256,
+    "dropout": 0.1,
+    "bias": false
+  },
+  "training": {
+    "target_tokens": 2000000000,
+    "max_steps": 61036,
+    "global_batch_size": 128,
+    "micro_batch_size": 32,
+    "warmup_steps": 100,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-05,
+    "lr_schedule": "cosine",
+    "weight_decay": 0.1,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1.0,
+    "precision": "fp32",
+    "seed": 42,
+    "eval_interval": 500,
+    "eval_steps": 32,
+    "log_interval": 50,
+    "checkpoint_interval": 100
+  },
+  "distributed": {
+    "num_workers": 2,
+    "use_gpu": true,
+    "strategy": "adaptive",
+    "communication_precision": "fp16",
+    "allocations": {
+      "NVIDIA GeForce RTX 3060": {
+        "batch_size": 112,
+        "micro_batch_size": 32
+      },
+      "NVIDIA GeForce GTX 1050": {
+        "batch_size": 16,
+        "micro_batch_size": 16
+      }
+    }
+  },
+  "continuation": {
+    "source_run": "production_1b",
+    "source_checkpoint": "latest",
+    "start_step": 30518,
+    "start_tokens": 1000013824,
+    "preserve_optimizer": true,
+    "preserve_rng": true
+  },
+  "checkpoint": {
+    "root": "/mnt/optiweave-data/checkpoints/llm",
+    "run_name": "production_2b",
+    "keep_previous": true,
+    "save_best": true,
+    "save_final": true,
+    "export_inference": true,
+    "milestone_percentages": [
+      60,
+      70,
+      80,
+      90,
+      100
+    ]
+  }
+}
