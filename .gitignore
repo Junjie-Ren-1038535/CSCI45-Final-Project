@@ -62,3 +62,33 @@ __pycache__/
 
 # Operating system files
 .DS_Store
+
+if ! grep -q '^# Release safety exclusions$' .gitignore; then
+
+cat >> .gitignore <<'EOF'
+
+# Release safety exclusions
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.parquet
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+logs/
+data/
+checkpoints/
+EOF
+
+fi
+
+git diff -- .gitignore
