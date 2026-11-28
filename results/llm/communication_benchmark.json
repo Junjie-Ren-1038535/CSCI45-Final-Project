@@ -1,0 +1,112 @@
+[
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float32",
+    "elements": 262144,
+    "payload_mib": 1.0,
+    "mean_ms": 11.033535399474204,
+    "algorithm_bandwidth_mbps": 760.2828736471678,
+    "bus_bandwidth_mbps": 760.2828736471678
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float32",
+    "elements": 1048576,
+    "payload_mib": 4.0,
+    "mean_ms": 44.401246262714274,
+    "algorithm_bandwidth_mbps": 755.7092384629115,
+    "bus_bandwidth_mbps": 755.7092384629115
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float32",
+    "elements": 4194304,
+    "payload_mib": 16.0,
+    "mean_ms": 158.01220081630163,
+    "algorithm_bandwidth_mbps": 849.4136991107156,
+    "bus_bandwidth_mbps": 849.4136991107156
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float32",
+    "elements": 8981760,
+    "payload_mib": 34.2626953125,
+    "mean_ms": 336.77585221594205,
+    "algorithm_bandwidth_mbps": 853.4350610616449,
+    "bus_bandwidth_mbps": 853.4350610616449
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float32",
+    "elements": 16777216,
+    "payload_mib": 64.0,
+    "mean_ms": 635.8418945397717,
+    "algorithm_bandwidth_mbps": 844.3465531452472,
+    "bus_bandwidth_mbps": 844.3465531452472
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float16",
+    "elements": 262144,
+    "payload_mib": 0.5,
+    "mean_ms": 5.4443032888229945,
+    "algorithm_bandwidth_mbps": 770.4023412161464,
+    "bus_bandwidth_mbps": 770.4023412161464
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float16",
+    "elements": 1048576,
+    "payload_mib": 2.0,
+    "mean_ms": 19.863986491691325,
+    "algorithm_bandwidth_mbps": 844.6046822986689,
+    "bus_bandwidth_mbps": 844.6046822986689
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float16",
+    "elements": 4194304,
+    "payload_mib": 8.0,
+    "mean_ms": 79.89711954141967,
+    "algorithm_bandwidth_mbps": 839.9409689007614,
+    "bus_bandwidth_mbps": 839.9409689007614
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float16",
+    "elements": 8981760,
+    "payload_mib": 17.13134765625,
+    "mean_ms": 173.7145006947685,
+    "algorithm_bandwidth_mbps": 827.2663446358329,
+    "bus_bandwidth_mbps": 827.2663446358329
+  },
+  {
+    "rank": 0,
+    "host": "gpu-1",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "dtype": "float16",
+    "elements": 16777216,
+    "payload_mib": 32.0,
+    "mean_ms": 311.7823139124085,
+    "algorithm_bandwidth_mbps": 860.9707607578207,
+    "bus_bandwidth_mbps": 860.9707607578207
+  }
+]

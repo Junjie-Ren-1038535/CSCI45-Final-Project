@@ -1,0 +1,446 @@
+[
+  {
+    "batch_size": 128,
+    "summary": {
+      "experiment": "convergence_batch128",
+      "strategy": "adaptive",
+      "communication_precision": "fp16",
+      "parameters": 8981760,
+      "precision": "fp32",
+      "world_size": 2,
+      "global_batch_size": 128,
+      "warmup_steps": 0,
+      "measured_steps": 3052,
+      "total_tokens": 100007936,
+      "training_seconds": 1726.2802097068634,
+      "wall_seconds": 1766.5141214860487,
+      "tokens_per_second": 57932.62034613846,
+      "end_to_end_tokens_per_second": 56613.15399837851,
+      "initial_loss": 9.75427532196045,
+      "final_loss": 4.793911933898926,
+      "final_validation_loss": 4.687666613608599,
+      "final_perplexity": 108.59947938465962,
+      "workers": [
+        {
+          "rank": 0,
+          "host": "gpu-1",
+          "gpu": "NVIDIA GeForce RTX 3060",
+          "local_batch": 112,
+          "micro_batch": 32,
+          "start_index": 0,
+          "loss_weight": 1.75,
+          "training_seconds": 1726.2802097068634,
+          "validation_seconds": 39.81889841606608,
+          "wall_seconds": 1766.5141214860487,
+          "peak_allocated_mib": 3048.31787109375,
+          "peak_reserved_mib": 3564.0
+        },
+        {
+          "rank": 1,
+          "host": "gpu-worker",
+          "gpu": "NVIDIA GeForce GTX 1050",
+          "local_batch": 16,
+          "micro_batch": 16,
+          "start_index": 112,
+          "loss_weight": 0.25,
+          "training_seconds": 1725.5278251094278,
+          "validation_seconds": 39.82577829877846,
+          "wall_seconds": 1766.471359249903,
+          "peak_allocated_mib": 1583.52392578125,
+          "peak_reserved_mib": 1814.0
+        }
+      ],
+      "config_sha256": "b814d309a066e4f1a52c8c839c0de730121dd1eac132f69e46c5fc1c48d4245c"
+    },
+    "validation_history": [
+      {
+        "validation_loss": 6.236423483118415,
+        "perplexity": 511.02754002151636,
+        "step": 305
+      },
+      {
+        "validation_loss": 5.814097983762622,
+        "perplexity": 334.9890965765247,
+        "step": 610
+      },
+      {
+        "validation_loss": 5.499586513265967,
+        "perplexity": 244.5907763110679,
+        "step": 915
+      },
+      {
+        "validation_loss": 5.283652648329735,
+        "perplexity": 197.08845701313157,
+        "step": 1220
+      },
+      {
+        "validation_loss": 5.126250496134162,
+        "perplexity": 168.38457431103865,
+        "step": 1525
+      },
+      {
+        "validation_loss": 5.007631668820977,
+        "perplexity": 149.55013216412615,
+        "step": 1830
+      },
+      {
+        "validation_loss": 4.908403625711799,
+        "perplexity": 135.423055875384,
+        "step": 2135
+      },
+      {
+        "validation_loss": 4.825686054304242,
+        "perplexity": 124.67197079237424,
+        "step": 2440
+      },
+      {
+        "validation_loss": 4.754382176324725,
+        "perplexity": 116.09190667488984,
+        "step": 2745
+      },
+      {
+        "validation_loss": 4.6879664827138186,
+        "perplexity": 108.6320498965711,
+        "step": 3050
+      },
+      {
+        "validation_loss": 4.687666613608599,
+        "perplexity": 108.59947938465962,
+        "step": 3052
+      }
+    ]
+  },
+  {
+    "batch_size": 256,
+    "summary": {
+      "experiment": "convergence_batch256",
+      "strategy": "adaptive",
+      "communication_precision": "fp16",
+      "parameters": 8981760,
+      "precision": "fp32",
+      "world_size": 2,
+      "global_batch_size": 256,
+      "warmup_steps": 0,
+      "measured_steps": 1526,
+      "total_tokens": 100007936,
+      "training_seconds": 1431.8437065774924,
+      "wall_seconds": 1472.2318885240238,
+      "tokens_per_second": 69845.56732036556,
+      "end_to_end_tokens_per_second": 67929.47278180633,
+      "initial_loss": 9.754070281982422,
+      "final_loss": 5.032750129699707,
+      "final_validation_loss": 4.941562125459313,
+      "final_perplexity": 139.98875885032345,
+      "workers": [
+        {
+          "rank": 0,
+          "host": "gpu-1",
+          "gpu": "NVIDIA GeForce RTX 3060",
+          "local_batch": 224,
+          "micro_batch": 32,
+          "start_index": 0,
+          "loss_weight": 1.75,
+          "training_seconds": 1431.8437065774924,
+          "validation_seconds": 40.14450536185177,
+          "wall_seconds": 1472.1962575360085,
+          "peak_allocated_mib": 3048.75537109375,
+          "peak_reserved_mib": 3554.0
+        },
+        {
+          "rank": 1,
+          "host": "gpu-worker",
+          "gpu": "NVIDIA GeForce GTX 1050",
+          "local_batch": 32,
+          "micro_batch": 16,
+          "start_index": 224,
+          "loss_weight": 0.25,
+          "training_seconds": 1431.530987185659,
+          "validation_seconds": 40.15086894761771,
+          "wall_seconds": 1472.2318885240238,
+          "peak_allocated_mib": 1617.84912109375,
+          "peak_reserved_mib": 1828.0
+        }
+      ],
+      "config_sha256": "4268b80d77ef68f3f68c6ec5c2d2472f1c09b353b3fbfee6768c02a13ce0ba60"
+    },
+    "validation_history": [
+      {
+        "validation_loss": 6.527800902724266,
+        "perplexity": 683.8926102406901,
+        "step": 152
+      },
+      {
+        "validation_loss": 6.123369205743074,
+        "perplexity": 456.399811851491,
+        "step": 304
+      },
+      {
+        "validation_loss": 5.846723942086101,
+        "perplexity": 346.0986818615561,
+        "step": 456
+      },
+      {
+        "validation_loss": 5.618335641920567,
+        "perplexity": 275.4305864177692,
+        "step": 608
+      },
+      {
+        "validation_loss": 5.4390278570353985,
+        "perplexity": 230.218269569035,
+        "step": 760
+      },
+      {
+        "validation_loss": 5.299595255404711,
+        "perplexity": 200.2557411409098,
+        "step": 912
+      },
+      {
+        "validation_loss": 5.18877892754972,
+        "perplexity": 179.2495425671294,
+        "step": 1064
+      },
+      {
+        "validation_loss": 5.0925200041383505,
+        "perplexity": 162.7996012332698,
+        "step": 1216
+      },
+      {
+        "validation_loss": 5.012184681370854,
+        "perplexity": 150.23258822928184,
+        "step": 1368
+      },
+      {
+        "validation_loss": 4.9448603224009275,
+        "perplexity": 140.4512315904771,
+        "step": 1520
+      },
+      {
+        "validation_loss": 4.941562125459313,
+        "perplexity": 139.98875885032345,
+        "step": 1526
+      }
+    ]
+  },
+  {
+    "batch_size": 512,
+    "summary": {
+      "experiment": "convergence_batch512",
+      "strategy": "adaptive",
+      "communication_precision": "fp16",
+      "parameters": 8981760,
+      "precision": "fp32",
+      "world_size": 2,
+      "global_batch_size": 512,
+      "warmup_steps": 0,
+      "measured_steps": 763,
+      "total_tokens": 100007936,
+      "training_seconds": 1384.1309854162973,
+      "wall_seconds": 1421.550432846183,
+      "tokens_per_second": 72253.23112748694,
+      "end_to_end_tokens_per_second": 70351.31057557157,
+      "initial_loss": 9.75847053527832,
+      "final_loss": 5.359472751617432,
+      "final_validation_loss": 5.282328011468053,
+      "final_perplexity": 196.82755921353018,
+      "workers": [
+        {
+          "rank": 0,
+          "host": "gpu-1",
+          "gpu": "NVIDIA GeForce RTX 3060",
+          "local_batch": 416,
+          "micro_batch": 32,
+          "start_index": 0,
+          "loss_weight": 1.625,
+          "training_seconds": 1384.1309854162973,
+          "validation_seconds": 37.28447608684655,
+          "wall_seconds": 1421.538798806956,
+          "peak_allocated_mib": 3049.50537109375,
+          "peak_reserved_mib": 3554.0
+        },
+        {
+          "rank": 1,
+          "host": "gpu-worker",
+          "gpu": "NVIDIA GeForce GTX 1050",
+          "local_batch": 96,
+          "micro_batch": 16,
+          "start_index": 416,
+          "loss_weight": 0.375,
+          "training_seconds": 1383.9634161889553,
+          "validation_seconds": 37.29352616914548,
+          "wall_seconds": 1421.550432846183,
+          "peak_allocated_mib": 1618.09912109375,
+          "peak_reserved_mib": 1828.0
+        }
+      ],
+      "config_sha256": "ba47b5fe956251136401bb0fa1c8daa207448732e7de2a5127063be265313140"
+    },
+    "validation_history": [
+      {
+        "validation_loss": 7.0302677769213915,
+        "perplexity": 1130.3332468219894,
+        "step": 76
+      },
+      {
+        "validation_loss": 6.465839443728328,
+        "perplexity": 642.8037345920516,
+        "step": 152
+      },
+      {
+        "validation_loss": 6.205236503854394,
+        "perplexity": 495.33609098293346,
+        "step": 228
+      },
+      {
+        "validation_loss": 6.025608032941818,
+        "perplexity": 413.8932262454829,
+        "step": 304
+      },
+      {
+        "validation_loss": 5.8617940451949835,
+        "perplexity": 351.3539237429828,
+        "step": 380
+      },
+      {
+        "validation_loss": 5.705873139202595,
+        "perplexity": 300.62785545279587,
+        "step": 456
+      },
+      {
+        "validation_loss": 5.574615525081754,
+        "perplexity": 263.64817003945655,
+        "step": 532
+      },
+      {
+        "validation_loss": 5.462157506495714,
+        "perplexity": 235.60519614892695,
+        "step": 608
+      },
+      {
+        "validation_loss": 5.366519397124648,
+        "perplexity": 214.1163153689814,
+        "step": 684
+      },
+      {
+        "validation_loss": 5.285660941153765,
+        "perplexity": 197.48466606578162,
+        "step": 760
+      },
+      {
+        "validation_loss": 5.282328011468053,
+        "perplexity": 196.82755921353018,
+        "step": 763
+      }
+    ]
+  },
+  {
+    "batch_size": 1024,
+    "summary": {
+      "experiment": "convergence_batch1024",
+      "strategy": "adaptive",
+      "communication_precision": "fp16",
+      "parameters": 8981760,
+      "precision": "fp32",
+      "world_size": 2,
+      "global_batch_size": 1024,
+      "warmup_steps": 0,
+      "measured_steps": 382,
+      "total_tokens": 100139008,
+      "training_seconds": 1211.0483828127035,
+      "wall_seconds": 1250.2135217359755,
+      "tokens_per_second": 82687.86732320598,
+      "end_to_end_tokens_per_second": 80097.52435004275,
+      "initial_loss": 9.757047653198242,
+      "final_loss": 5.785082817077637,
+      "final_validation_loss": 5.7003771141171455,
+      "final_perplexity": 298.98012933751346,
+      "workers": [
+        {
+          "rank": 0,
+          "host": "gpu-1",
+          "gpu": "NVIDIA GeForce RTX 3060",
+          "local_batch": 864,
+          "micro_batch": 32,
+          "start_index": 0,
+          "loss_weight": 1.6875,
+          "training_seconds": 1211.0483828127035,
+          "validation_seconds": 39.101216144976206,
+          "wall_seconds": 1250.2119268449605,
+          "peak_allocated_mib": 3051.49267578125,
+          "peak_reserved_mib": 3554.0
+        },
+        {
+          "rank": 1,
+          "host": "gpu-worker",
+          "gpu": "NVIDIA GeForce GTX 1050",
+          "local_batch": 160,
+          "micro_batch": 16,
+          "start_index": 864,
+          "loss_weight": 0.3125,
+          "training_seconds": 1210.9628408069257,
+          "validation_seconds": 39.109071002108976,
+          "wall_seconds": 1250.2135217359755,
+          "peak_allocated_mib": 1618.34912109375,
+          "peak_reserved_mib": 1828.0
+        }
+      ],
+      "config_sha256": "8930816c99a3855fa2e4af9afc702d4a53826adada72663731f846d46b50e571"
+    },
+    "validation_history": [
+      {
+        "validation_loss": 7.528045896440744,
+        "perplexity": 1859.4683572983463,
+        "step": 38
+      },
+      {
+        "validation_loss": 6.9654016606509686,
+        "perplexity": 1059.3403273107015,
+        "step": 76
+      },
+      {
+        "validation_loss": 6.600590962916613,
+        "perplexity": 735.5297316255659,
+        "step": 114
+      },
+      {
+        "validation_loss": 6.376227276399732,
+        "perplexity": 587.7062665498777,
+        "step": 152
+      },
+      {
+        "validation_loss": 6.219339966773987,
+        "perplexity": 502.3715406599823,
+        "step": 190
+      },
+      {
+        "validation_loss": 6.09506138600409,
+        "perplexity": 443.6612789343152,
+        "step": 228
+      },
+      {
+        "validation_loss": 5.989421544596553,
+        "perplexity": 399.1836331990906,
+        "step": 266
+      },
+      {
+        "validation_loss": 5.896340738981962,
+        "perplexity": 363.70414147148557,
+        "step": 304
+      },
+      {
+        "validation_loss": 5.795483892783523,
+        "perplexity": 328.8112548855965,
+        "step": 342
+      },
+      {
+        "validation_loss": 5.701698310673237,
+        "perplexity": 299.3754019136194,
+        "step": 380
+      },
+      {
+        "validation_loss": 5.7003771141171455,
+        "perplexity": 298.98012933751346,
+        "step": 382
+      }
+    ]
+  }
+]

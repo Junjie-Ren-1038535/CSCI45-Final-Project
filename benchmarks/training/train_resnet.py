@@ -1,5 +1,6 @@
 
 import argparse
+from pathlib import Path
 import time
 
 import torch
@@ -33,7 +34,7 @@ def main():
     )
     parser.add_argument(
         "--data-dir",
-        default="/home/a/homelab-data/datasets",
+        default=str(Path.home() / "homelab-data" / "datasets"),
     )
     parser.add_argument(
         "--model",

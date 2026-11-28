@@ -1,5 +1,6 @@
 
 import argparse
+import os
 import csv
 import socket
 import time
@@ -18,7 +19,10 @@ def train_func(config):
     os.environ["NCCL_DEBUG"] = "INFO"
     os.environ["NCCL_DEBUG_SUBSYS"] = "INIT,NET"
     os.environ["NCCL_DEBUG_FILE"] = "/tmp/nccl-debug.%h.%p.log"
-    os.environ["NCCL_SOCKET_IFNAME"] = "enp4s0,enp5s0"
+    if os.getenv("OPTIWEAVE_NCCL_INTERFACE"):
+        os.environ["NCCL_SOCKET_IFNAME"] = os.environ[
+            "OPTIWEAVE_NCCL_INTERFACE"
+        ]
 
     import torch
     from torch import nn
@@ -204,14 +208,21 @@ def main():
     ray.init(
         address="auto",
         runtime_env={
-            "working_dir": "/home/a/optiweave-github"
+            "working_dir": str(Path(__file__).resolve().parents[2]),
+            "excludes": [
+                ".git/",
+                "results/",
+                "logs/",
+                "docs/",
+                ".venv/",
+                "__pycache__/",
+            ]
         },
     )
 
     gpu_resources = {
-	"rtx3060": {"node:10.10.10.20": 0.001},
-	"gtx1050": {"node:100.100.235.122": 0.001},
-
+        "rtx3060": os.getenv("OPTIWEAVE_RTX3060_NODE"),
+        "gtx1050": os.getenv("OPTIWEAVE_GTX1050_NODE"),
     }
 
     resources_per_worker = {"GPU": 1}
@@ -220,7 +231,20 @@ def main():
         if args.workers != 1:
             parser.error("--gpu selection requires --workers 1")
 
-        resources_per_worker.update(gpu_resources[args.gpu])
+        node_address = gpu_resources[args.gpu]
+
+        if not node_address:
+            parser.error(
+                "Set the corresponding OPTIWEAVE GPU node "
+                "environment variable or use --gpu auto"
+            )
+
+        resource = f"node:{node_address}"
+
+        if resource not in ray.cluster_resources():
+            parser.error(f"GPU node resource not found: {resource}")
+
+        resources_per_worker[resource] = 0.001
 
     trainer = TorchTrainer(
         train_loop_per_worker=train_func,
