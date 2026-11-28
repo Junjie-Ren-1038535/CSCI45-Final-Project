@@ -1,0 +1,46 @@
+{
+    "experiment": "final_manual_1024_trial3",
+    "dataset_root": "/mnt/optiweave-data/tokenized",
+    "model": {
+        "vocab_size": 16384,
+        "block_size": 256,
+        "n_layer": 6,
+        "n_head": 8,
+        "n_embd": 256,
+        "dropout": 0.1,
+        "bias": false
+    },
+    "training": {
+        "max_steps": 64,
+        "global_batch_size": 1024,
+        "micro_batch_size": 32,
+        "warmup_steps": 2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.1,
+        "beta1": 0.9,
+        "beta2": 0.95,
+        "grad_clip": 1.0,
+        "precision": "fp32",
+        "seed": 42,
+        "eval_interval": 16,
+        "eval_steps": 2,
+        "log_interval": 5,
+        "checkpoint_interval": 100
+    },
+    "distributed": {
+        "num_workers": 2,
+        "use_gpu": true,
+        "strategy": "adaptive",
+        "communication_precision": "fp16",
+        "allocations": {
+            "NVIDIA GeForce RTX 3060": {
+                "batch_size": 864,
+                "micro_batch_size": 32
+            },
+            "NVIDIA GeForce GTX 1050": {
+                "batch_size": 160,
+                "micro_batch_size": 16
+            }
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "experiment": "final_single_1024_trial3",
+    "dataset_root": "/mnt/optiweave-data/tokenized",
+    "model": {
+        "vocab_size": 16384,
+        "block_size": 256,
+        "n_layer": 6,
+        "n_head": 8,
+        "n_embd": 256,
+        "dropout": 0.1,
+        "bias": false
+    },
+    "training": {
+        "max_steps": 64,
+        "global_batch_size": 1024,
+        "micro_batch_size": 32,
+        "warmup_steps": 2,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.1,
+        "beta1": 0.9,
+        "beta2": 0.95,
+        "grad_clip": 1.0,
+        "precision": "fp32",
+        "seed": 42,
+        "eval_interval": 16,
+        "eval_steps": 2,
+        "log_interval": 5,
+        "checkpoint_interval": 100
+    },
+    "distributed": {
+        "num_workers": 1,
+        "use_gpu": true,
+        "target_gpu": "NVIDIA GeForce RTX 3060",
+        "strategy": "single_gpu"
+    }
+}

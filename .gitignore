@@ -28,3 +28,37 @@ checkpoints/
 .vscode/
 .idea/
 .DS_Store
+
+# Runtime logs
+/logs/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Model artifacts and datasets
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.bin
+*.parquet
+
+# Generated numerical validation artifacts
+/results/cross_language/validation/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
