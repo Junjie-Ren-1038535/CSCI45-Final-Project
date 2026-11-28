@@ -1,0 +1,49 @@
+{
+  "experiment": "instruction_sft_2b",
+  "seed": 42,
+  "base_checkpoint": "/mnt/optiweave-data/checkpoints/llm/production_2b/inference/best.pt",
+  "dataset_root": "/mnt/optiweave-data/instruction/processed",
+  "output_root": "/mnt/optiweave-data/checkpoints/llm/instruction_sft_2b",
+  "training": {
+    "epochs": 3,
+    "global_batch_size": 128,
+    "learning_rate": 5e-05,
+    "min_learning_rate": 5e-06,
+    "warmup_steps": 50,
+    "weight_decay": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1.0,
+    "eval_interval": 250,
+    "log_interval": 25,
+    "dynamic_padding": true,
+    "length_aware_batching": true,
+    "bucket_multiplier": 16,
+    "checkpoint_interval": 100,
+    "max_steps": 2250
+  },
+  "distributed": {
+    "num_workers": 2,
+    "communication_precision": "fp16",
+    "allocations": {
+      "NVIDIA GeForce RTX 3060": {
+        "batch_size": 112,
+        "micro_batch_size": 16
+      },
+      "NVIDIA GeForce GTX 1050": {
+        "batch_size": 16,
+        "micro_batch_size": 8
+      }
+    }
+  },
+  "model": {
+    "vocab_size": 16384,
+    "block_size": 256,
+    "n_layer": 6,
+    "n_head": 8,
+    "n_embd": 256,
+    "dropout": 0.1,
+    "bias": false
+  },
+  "pretraining_tokens": 2000027648
+}
