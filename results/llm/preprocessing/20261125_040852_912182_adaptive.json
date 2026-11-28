@@ -1,0 +1,107 @@
+{
+  "status": "interrupted",
+  "mode": "adaptive",
+  "calibration": "results/llm/calibration/20261125_040206_154373_concurrent.json",
+  "selected_shards": 18,
+  "previously_completed": 1,
+  "completed_shards": 0,
+  "failed_shards": 0,
+  "processed_bytes": 0,
+  "processed_tokens": 0,
+  "elapsed_seconds": 77.09747102903202,
+  "tokens_per_second": 0.0,
+  "workers": [
+    {
+      "hostname": "gpu-1",
+      "node_id": "54696549adfce194e8063ac67eecda8dcd43faee8a7210626a27d29e",
+      "threads": 16,
+      "rate": 3406076.8602663544,
+      "initial_rate": 3406076.8602663544,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "homelab-head",
+      "node_id": "7d86d1f899a8b7878d9488d1dc23c647cf03c8fd372b8e6a0a87e9f4",
+      "threads": 8,
+      "rate": 1984793.9672195995,
+      "initial_rate": 1984793.9672195995,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-worker-02",
+      "node_id": "3d4cb32d779ff1e5138536730e238f3ffa4a92d0863b039c37c5bae5",
+      "threads": 8,
+      "rate": 1976349.4845058948,
+      "initial_rate": 1976349.4845058948,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-worker-3",
+      "node_id": "01e935187c97e6250235637704aaf7084e00d5f578224c4814f7e0db",
+      "threads": 12,
+      "rate": 1884104.8689670735,
+      "initial_rate": 1884104.8689670735,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-worker-1",
+      "node_id": "f282276472f181265bb5a3707dc7fe7c358b544f040409588c746332",
+      "threads": 8,
+      "rate": 1862210.8062488125,
+      "initial_rate": 1862210.8062488125,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-4",
+      "node_id": "d8bdc27568cbaefd3cac0c22d87fa25a28330421ec5a248e920a9958",
+      "threads": 8,
+      "rate": 1794496.5942399483,
+      "initial_rate": 1794496.5942399483,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "gpu-worker",
+      "node_id": "4852cc0d0846707d904593a132fba71f1bfb2217b61570757c54b73c",
+      "threads": 4,
+      "rate": 1479461.2292343061,
+      "initial_rate": 1479461.2292343061,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-5",
+      "node_id": "2d136a5acb34fdbc8b25e3b962c73f04b1ebba6e7710610f0ad88809",
+      "threads": 4,
+      "rate": 1215581.2471762127,
+      "initial_rate": 1215581.2471762127,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    },
+    {
+      "hostname": "cpu-6",
+      "node_id": "5f4ca457579d76561c00b9a573c2b6dec1c6b798b8c647b5d37c7c63",
+      "threads": 4,
+      "rate": 1196092.9608151873,
+      "initial_rate": 1196092.9608151873,
+      "completed_shards": 0,
+      "completed_tokens": 0,
+      "processing_seconds": 0.0
+    }
+  ],
+  "results": [],
+  "failures": []
+}
